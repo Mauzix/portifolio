@@ -1,0 +1,220 @@
+/* ==========================
+   RESET + VARIÁVEIS
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-0: #0b1020;   /* fundo geral */
+  --bg-1: #0f1530;   /* caixas */
+  --text-0: #e6e8ef; /* texto principal */
+  --text-1: #b5bbd1; /* texto secundário */
+  --brand: #ffd34e;  /* destaque amarelo */
+  --muted: #2a335a;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+/* ==========================
+   UTILITÁRIOS
+========================== */
+
+.margin20 { margin: 20px; }
+.gap20 { display: flex; gap: 20px; }
+.espaçamento-interno { padding: 20px 0; }
+.espaco-texto { margin: 40px; }
+.limitar-secao { max-width: 1000px; margin: 0 auto; text-align: center; }
+.limitar-texto { max-width: 600px; }
+.limite-contato { max-width: 340px; margin: 0 auto; }
+.tamanho-pai { font-size: 100px; }
+
+/* ==========================
+   LAYOUT GERAL
+========================== */
+
+header{
+    position: fixed;
+    left: 0;
+    right: 0;
+    min-width: 520px;
+    
+}
+
+header h1{
+  white-space: nowrap;
+}
+.fundo-azul {
+  background-color: var(--bg-0);
+  padding: 1rem;
+}
+
+.display-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.display-flex-amarelo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.card-lado-lado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card-amarelo {
+  display: flex;
+  justify-content: space-around;
+}
+
+.imagem-fundo {
+  background-image: url(../imagens/1308327-cenario-de-montanhas-a-noite-vetor.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+}
+
+/* ==========================
+   TIPOGRAFIA
+========================== */
+.quebrar-sec p{
+    text-align: justify
+}
+.letra-amarela {
+  color: var(--brand);
+  font-size: 2rem;
+}
+
+.texto-branco,
+.letra-amarela {
+  font-size: 2rem;
+}
+
+.letra-cinza {
+  color: var(--text-0);
+  /* text-align: justify; */
+}
+
+.card3,
+.letra-cinza {
+  text-align: center;
+}
+
+.card h3,
+.card .letra-cinza {
+  font-size: 1.5rem;
+}
+
+nav a {
+  color: var(--text-1);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+main{
+  background-color: var(--bg-1);
+}
+
+/* ==========================
+COMPONENTES
+========================== */
+.card-projeto{
+  width: 90%;
+  height: 60%;
+}
+.quebrar-sec img {
+    width: 40rem;
+    height: 10rem;
+    border-radius: 100%;
+}
+#projetos img{
+  width: 60%;
+  border-radius: 30px;
+}
+  .container-card{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+.card {
+  box-shadow: var(--shadow);
+  height: 60;
+  width: 30%;
+  min-width: 350px;
+  margin: 0 auto 20px 20px;
+  padding: 20px;
+  background-color: var(--bg-2);
+  border-radius: 20px;
+  flex-grow: 1;
+  
+}
+
+.botao-amarelo {
+  background-color: var(--brand);
+  padding: 30px 0;
+  border-radius: 105%;
+  width: 32%;
+  margin-top: 20px;
+}
+
+.botao-amarelo a {
+  text-decoration: none;
+  color: var(--bg-0);
+  font-weight: 600;
+}
+
+footer {
+  padding: 20px;
+  background-color: var(--muted);
+}
+
+/* ==========================
+   ESTADOS (hover, active)
+========================== */
+.card:hover {
+  background-color: #e2e4ee34;
+  transition: 0.5s;
+  
+}
+
+.botao-amarelo:hover {
+  border: 5px double orangered;
+  transition: 0.1s;
+}
+
+header a:hover {
+  color: rgba(255, 115, 0, 0.911);
+  transition: 0.9s;
+  font-size: 1.5rem;
+}
+
+/* ==========================< . >
+   RESPONSIVIDADE
+========================== */
+@media (max-width: 666px) {
+  .quebrar-sec { display: block; }
+   #sobre img{ width:15rem ;}
+}
+@media screen  and (max-width:360){
+  .centralizar{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+  .display-flex{
+   display: flex;
+   flex-direction: column;
+   align-items: center; 
+}
+}
